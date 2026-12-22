@@ -3,7 +3,7 @@ import { ContactButton } from './ContactButton';
 import { FadeIn } from './FadeIn';
 import { Magnet } from './Magnet';
 
-const HERO_PORTRAIT_URL = `${import.meta.env.BASE_URL}assets/hero-portrait.webp`;
+const HERO_PORTRAIT_URL = '/moein1/assets/hero-portrait.webp';
 
 interface HeroSectionProps {
   onOpenContact: () => void;
