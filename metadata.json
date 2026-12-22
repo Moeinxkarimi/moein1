@@ -1,0 +1,6 @@
+{
+  "name": "Vesper -- 3D Artist",
+  "description": "Portfolio of Vesper, a 3D artist crafting midnight stories that bite back.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
