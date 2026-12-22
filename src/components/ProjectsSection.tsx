@@ -12,6 +12,8 @@ export interface ProjectItem {
   images: [string, string, string];
 }
 
+const asset = (file: string) => `${import.meta.env.BASE_URL}assets/projects/${file}`;
+
 export const PROJECTS: ProjectItem[] = [
   {
     number: '۰۱',
@@ -19,11 +21,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'سفارشی',
     summary:
       'هویت بصری کامل سه‌بعدی و سیستم لانچ وب با دارایی‌های مجسمه‌گونه اختصاصی، نورپردازی استودیویی و نمایش تعاملی محصولات.',
-    images: [
-      '/assets/projects/p1-1.webp',
-      '/assets/projects/p1-2.webp',
-      '/assets/projects/p1-3.webp',
-    ],
+    images: [asset('p1-1.webp'), asset('p1-2.webp'), asset('p1-3.webp')],
   },
   {
     number: '۰۲',
@@ -31,11 +29,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'شخصی',
     summary:
       'یک پروژه کاوشگرانه در هویت برند که متریال شیشه‌ای سه‌بعدی، اتمسفر بنفش لطیف و تایپوگرافی دقیق را در نقاط تماس دیجیتال ترکیب می‌کند.',
-    images: [
-      '/assets/projects/p2-1.webp',
-      '/assets/projects/p2-2.webp',
-      '/assets/projects/p2-3.webp',
-    ],
+    images: [asset('p2-1.webp'), asset('p2-2.webp'), asset('p2-3.webp')],
   },
   {
     number: '۰۳',
@@ -43,11 +37,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'سفارشی',
     summary:
       'طراحی وب اثرگذار، مطالعات حرکتی و رندرهای فوتورئالیستیک اختصاصی برای ارتقای حضور برند سولاریس دیجیتال در کمپین‌ها و محصولات.',
-    images: [
-      '/assets/projects/p3-1.webp',
-      '/assets/projects/p3-2.webp',
-      '/assets/projects/p3-3.webp',
-    ],
+    images: [asset('p3-1.webp'), asset('p3-2.webp'), asset('p3-3.webp')],
   },
 ];
 

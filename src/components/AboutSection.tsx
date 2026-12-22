@@ -2,7 +2,7 @@ import { AnimatedText } from './AnimatedText';
 import { ContactButton } from './ContactButton';
 import { FadeIn } from './FadeIn';
 
-const SPRITE_SHEET_URL = '/assets/about-sprites.webp';
+const SPRITE_SHEET_URL = `${import.meta.env.BASE_URL}assets/about-sprites.webp`;
 
 const SHEET_SIZE = 2048;
 

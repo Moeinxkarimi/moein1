@@ -9,8 +9,8 @@ interface MarqueeItem {
 const makeItem = (num: number): MarqueeItem => {
   const id = String(num).padStart(2, '0');
   return {
-    video: `/assets/marquee/${id}.mp4`,
-    poster: `/assets/marquee/${id}.webp`,
+    video: `${import.meta.env.BASE_URL}assets/marquee/${id}.mp4`,
+    poster: `${import.meta.env.BASE_URL}assets/marquee/${id}.webp`,
     label: num,
   };
 };
